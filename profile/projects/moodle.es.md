@@ -1,7 +1,7 @@
 <!--
   GENERATED FILE — DO NOT EDIT.
   Rendered from profile/data/content.json + the GitHub API by
-  profile-generator. Last generated: 2026-12-12
+  profile-generator. Last generated: 2026-12-13
 -->
 
 <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-off-dark.svg"><img alt="EN" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-off-light.svg" height="32"></picture></a><a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-on-dark.svg"><img alt="ES" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-on-light.svg" height="32"></picture></a>
@@ -10,7 +10,7 @@
 
 Plugins que añaden funciones a Moodle para docentes, administración e integraciones.
 
-<p><b>10 plugins</b> · Moodle <code>4.0</code> – <code>5.3</code> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle-unpublished.es.md"><b>5</b> sin publicar</a></p>
+<p><b>16 plugins</b> · Moodle <code>4.0</code> – <code>5.3</code> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle-unpublished.es.md"><b>11</b> sin publicar</a></p>
 
 ---
 
