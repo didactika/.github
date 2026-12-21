@@ -10,7 +10,7 @@
 
 Not in the Moodle plugins directory yet. They can be installed from their repository.
 
-<p><b>11 plugins</b> · Moodle <code>4.0</code> – <code>5.3</code></p>
+<p><b>10 plugins</b> · Moodle <code>4.0</code> – <code>5.3</code></p>
 
 ---
 
@@ -21,7 +21,6 @@ Not in the Moodle plugins directory yet. They can be installed from their reposi
 | <a href="#local_filebank"><b>local_filebank</b></a> | Moodle local plugin that organises the public files of related courses into a reusable library, with profiles… | 4.0 – 5.3 | 8.3+ | — |
 | <a href="#local_iconrestyle"><b>local_iconrestyle</b></a> | Moodle local plugin to restyle the icons of the whole site, a category, a course or an activity from one… | 4.0 – 5.3 | 8.3+ | — |
 | <a href="#local_multidash"><b>local_multidash</b></a> | Moodle local plugin that gives each person several dashboards, by role, cohort or name, each with its own… | 4.5 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-local_multidash/releases/tag/v1.0.0-m503">v1.0.0-m503</a> |
-| <a href="#mod_smarturl"><b>mod_smarturl</b></a> | Moodle activity module for resources that live at a URL: shows them inside Moodle as cards, embeds or… | 4.5 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-mod_smarturl/releases/tag/v1.0.2-m503">v1.0.2-m503</a> |
 | <a href="#repository_filebank"><b>repository_filebank</b></a> | Moodle repository plugin that offers the FileBank library inside the file picker, so teachers can pick files… | 4.0 – 5.3 | 8.3+ | — |
 | <a href="#repository_multipicker"><b>repository_multipicker</b></a> | Moodle repository plugin that adds multiple selection of files and folders, with a review before the import,… | 4.0 – 5.3 | 8.3+ | — |
 | <a href="#smarturlmeta_identifier"><b>smarturlmeta_identifier</b></a> | Smart URL metadata extension for Moodle that adds an ISBN field type: each ISBN-10 or ISBN-13 is checked and… | 4.5 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-smarturlmeta_identifier/releases/tag/v1.0.0-m503">v1.0.0-m503</a> |
@@ -39,7 +38,6 @@ Not in the Moodle plugins directory yet. They can be installed from their reposi
 | <a href="#local_filebank">local_filebank</a> | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | <a href="#local_iconrestyle">local_iconrestyle</a> | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | <a href="#local_multidash">local_multidash</a> | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ |
-| <a href="#mod_smarturl">mod_smarturl</a> | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ |
 | <a href="#repository_filebank">repository_filebank</a> | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | <a href="#repository_multipicker">repository_multipicker</a> | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | <a href="#smarturlmeta_identifier">smarturlmeta_identifier</a> | · | · | · | · | · | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -85,18 +83,6 @@ Moodle local plugin that gives each person several dashboards, by role, cohort o
 <p><b>Supported Moodle:</b> <code>4.5</code> · <code>5.0</code> · <code>5.1</code> · <code>5.2</code> · <code>5.3</code></p>
 
 <sub><a href="https://github.com/didactika/moodle-local_multidash">GitHub</a> · <a href="https://github.com/didactika/moodle-local_multidash/releases">Releases</a></sub>
-
----
-
-### mod_smarturl
-
-<p><a href="https://moodle.org"><img alt="Moodle 4.5+" src="https://img.shields.io/badge/Moodle-4.5+-f98012?style=flat-square&logo=moodle&logoColor=white"></a> <a href="https://www.php.net"><img alt="PHP 8.3+" src="https://img.shields.io/badge/PHP-8.3+-777bb4?style=flat-square&logo=php&logoColor=white"></a> <a href="https://github.com/didactika/moodle-mod_smarturl/blob/main/LICENSE"><img alt="License GPL v3" src="https://img.shields.io/badge/License-GPL_v3-blue?style=flat-square"></a> <img alt="release" src="https://img.shields.io/github/v/release/didactika/moodle-mod_smarturl?style=flat-square&color=0d9488&labelColor=1f2328&label=release"></p>
-
-Moodle activity module for resources that live at a URL: shows them inside Moodle as cards, embeds or viewers, describes them with site-defined fields and builds each learner&#39;s link. Extensible with players, metadata types, catalogues and completion rules.
-
-<p><b>Supported Moodle:</b> <code>4.5</code> · <code>5.0</code> · <code>5.1</code> · <code>5.2</code> · <code>5.3</code></p>
-
-<sub><a href="https://github.com/didactika/moodle-mod_smarturl">GitHub</a> · <a href="https://github.com/didactika/moodle-mod_smarturl/releases">Releases</a></sub>
 
 ---
 
