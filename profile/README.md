@@ -32,64 +32,45 @@ We believe in free, robust and scalable educational infrastructure, able to meet
 
 ## Projects
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-<p>&nbsp;</p>
-<h3><a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.md">Moodle plugins</a></h3>
-<p>Plugins that add features to Moodle for teachers, administrators and integrations.</p>
-<p><a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.md"><b>7</b> published</a> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle-unpublished.md#released-on-github"><b>6</b> released</a> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle-unpublished.md#in-development"><b>4</b> in development</a></p>
-<p><sub><b>Published:</b> Install it from the Moodle plugins directory.<br><b>Released:</b> Download the GitHub release and install it on your site.<br><b>In development:</b> No release yet: install it from the repository.</sub></p>
-<p>&nbsp;</p>
-</td>
-<td width="50%" valign="top" align="center">
-<p>&nbsp;</p>
-<h3><a href="https://github.com/didactika/.github/blob/main/profile/projects/npm.md">NPM packages</a></h3>
-<p>TypeScript libraries for Node.js backends and data layers.</p>
-<p><a href="https://github.com/didactika/.github/blob/main/profile/projects/npm.md"><b>6</b> published</a> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/npm-unpublished.md#in-development"><b>1</b> in development</a></p>
-<p><sub><b>Published:</b> Install it from npm.<br><b>In development:</b> No release yet: use it from the repository.</sub></p>
-<p>&nbsp;</p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top" align="center">
-<p>&nbsp;</p>
-<h3><a href="https://github.com/didactika/.github/blob/main/profile/projects/services.md">Services</a></h3>
-<p>Self-hosted services with an HTTP API, shipped as container images.</p>
-<p><a href="https://github.com/didactika/.github/blob/main/profile/projects/services.md"><b>4</b> published</a></p>
-<p><sub><b>Published:</b> Pull its container image from ghcr.io.</sub></p>
-<p>&nbsp;</p>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/card-moodle-en-dark.svg"><img alt="Moodle plugins: 17 plugins, 7 published, 6 released, 4 in development" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/card-moodle-en-light.svg" width="272"></picture></a>
+<a href="https://github.com/didactika/.github/blob/main/profile/projects/npm.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/card-npm-en-dark.svg"><img alt="NPM packages: 7 packages, 6 published, 1 in development" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/card-npm-en-light.svg" width="272"></picture></a>
+<a href="https://github.com/didactika/.github/blob/main/profile/projects/services.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/card-services-en-dark.svg"><img alt="Services: 4 services, 4 published" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/card-services-en-light.svg" width="272"></picture></a>
+</p>
 
 ## By the numbers
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/languages-en-dark.svg">
-  <img alt="Code by language" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/languages-en-light.svg" width="48%">
-</picture>
+  <img alt="Code by language" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/languages-en-light.svg" width="408">
+</picture>&nbsp;&nbsp;&nbsp;&nbsp;
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/licenses-en-dark.svg">
-  <img alt="Repositories by license" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/licenses-en-light.svg" width="48%">
+  <img alt="Repositories by license" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/licenses-en-light.svg" width="408">
 </picture>
 </p>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-en-dark.svg">
   <img alt="Commits per day over the last 30 days, and the days with activity in the 8 most recently active repositories" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-en-light.svg" width="100%">
 </picture>
+</p>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-en-dark.svg">
   <img alt="Weekly commits, last 52 weeks" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-en-light.svg" width="100%">
 </picture>
+</p>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-en-dark.svg">
   <img alt="Commits by day of week" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-en-light.svg" width="100%">
 </picture>
+</p>
 
 ## Contributors
 
@@ -138,15 +119,11 @@ A technical team with a background in Moodle, web development, microservices and
 
 ## Member organizations
 
-<table>
-<tr>
-<td width="100%" valign="top" align="center">
-<a href="https://github.com/resilientmq"><img src="https://avatars.githubusercontent.com/u/212049492?v=4&s=160" width="72" height="72" alt="ResilientMQ logo"></a><br>
-<h3><a href="https://github.com/resilientmq">ResilientMQ</a></h3>
-<p><sub>Reliable event processing for RabbitMQ, developed as part of Didactika.</sub></p>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/resilientmq"><img src="https://avatars.githubusercontent.com/u/212049492?v=4&s=160" width="72" height="72" alt="ResilientMQ logo"></a><br>
+  <a href="https://github.com/resilientmq"><strong>ResilientMQ</strong></a><br>
+  <sub>Reliable event processing for RabbitMQ, developed as part of Didactika.</sub>
+</p>
 
 ---
 
