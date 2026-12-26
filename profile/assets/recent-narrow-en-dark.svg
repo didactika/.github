@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="416" viewBox="0 0 360 416" role="img">
+<rect width="360" height="416" fill="#0d1117"/>
+<style>
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(9px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+.rise{animation:rise .7s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+.fade{animation:fade .8s ease-out var(--d,0s) both}
+.draw{animation:draw 1.7s ease-out .1s both}
+@media (prefers-reduced-motion:reduce){
+.bar,.rise,.fade,.draw{animation:none;transform:none;opacity:1;stroke-dashoffset:0}
+}
+</style>
+<style>
+@keyframes grow-up{from{transform:scaleY(0)}}
+.column{transform-box:fill-box;transform-origin:center bottom;animation:grow-up .9s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+@media (prefers-reduced-motion:reduce){
+.column{animation:none;transform:none}
+}
+</style>
+<g>
+<text x="0" y="16" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="start">Last 30 days, day by day</text>
+<text x="0" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">All repositories</text>
+<line x1="0" y1="76" x2="360" y2="76" stroke="#21262d" stroke-width="1"/>
+<line x1="0" y1="46" x2="360" y2="46" stroke="#21262d" stroke-width="1"/>
+<path class="column" style="--d:0.00s" d="M1.0,106V102.7Q1.0,99.7 4.0,99.7H8.0Q11.0,99.7 11.0,102.7V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.01s" d="M13.0,106V106.0Q13.0,104.0 15.0,104.0H21.0Q23.0,104.0 23.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.04s" d="M37.0,106V102.1Q37.0,99.1 40.0,99.1H44.0Q47.0,99.1 47.0,102.1V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.06s" d="M49.0,106V98.3Q49.0,95.3 52.0,95.3H56.0Q59.0,95.3 59.0,98.3V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.07s" d="M61.0,106V102.1Q61.0,99.1 64.0,99.1H68.0Q71.0,99.1 71.0,102.1V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.09s" d="M73.0,106V106.0Q73.0,103.0 76.0,103.0H80.0Q83.0,103.0 83.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.10s" d="M85.0,106V106.0Q85.0,103.2 87.8,103.2H92.2Q95.0,103.2 95.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.12s" d="M97.0,106V106.0Q97.0,104.0 99.0,104.0H105.0Q107.0,104.0 107.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.14s" d="M109.0,106V106.0Q109.0,104.0 111.0,104.0H117.0Q119.0,104.0 119.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.15s" d="M121.0,106V106.0Q121.0,104.0 123.0,104.0H129.0Q131.0,104.0 131.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.16s" d="M133.0,106V105.4Q133.0,102.4 136.0,102.4H140.0Q143.0,102.4 143.0,105.4V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.18s" d="M145.0,106V104.6Q145.0,101.6 148.0,101.6H152.0Q155.0,101.6 155.0,104.6V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.20s" d="M157.0,106V106.0Q157.0,103.2 159.8,103.2H164.2Q167.0,103.2 167.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.22s" d="M181.0,106V90.6Q181.0,87.6 184.0,87.6H188.0Q191.0,87.6 191.0,90.6V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.24s" d="M193.0,106V100.2Q193.0,97.2 196.0,97.2H200.0Q203.0,97.2 203.0,100.2V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.26s" d="M205.0,106V82.0Q205.0,79.0 208.0,79.0H212.0Q215.0,79.0 215.0,82.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.27s" d="M217.0,106V95.2Q217.0,92.2 220.0,92.2H224.0Q227.0,92.2 227.0,95.2V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.28s" d="M229.0,106V61.4Q229.0,58.4 232.0,58.4H236.0Q239.0,58.4 239.0,61.4V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.30s" d="M241.0,106V92.5Q241.0,89.5 244.0,89.5H248.0Q251.0,89.5 251.0,92.5V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.32s" d="M253.0,106V106.0Q253.0,104.0 255.0,104.0H261.0Q263.0,104.0 263.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.34s" d="M277.0,106V106.0Q277.0,104.0 279.0,104.0H285.0Q287.0,104.0 287.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.36s" d="M289.0,106V106.0Q289.0,104.0 291.0,104.0H297.0Q299.0,104.0 299.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.38s" d="M301.0,106V106.0Q301.0,104.0 303.0,104.0H309.0Q311.0,104.0 311.0,106.0V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.39s" d="M313.0,106V103.5Q313.0,100.5 316.0,100.5H320.0Q323.0,100.5 323.0,103.5V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.40s" d="M325.0,106V91.9Q325.0,88.9 328.0,88.9H332.0Q335.0,88.9 335.0,91.9V106Z" fill="#14b8a6"/>
+<path class="column" style="--d:0.42s" d="M337.0,106V104.3Q337.0,101.3 340.0,101.3H344.0Q347.0,101.3 347.0,104.3V106Z" fill="#14b8a6"/>
+<line x1="0" y1="106" x2="360" y2="106" stroke="#383835" stroke-width="1"/>
+<g class="fade" style="--d:.5s"><text x="234.0" y="54.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#c3c2b7" text-anchor="middle">173</text></g>
+<g class="fade" style="--d:0.20s">
+<text x="0" y="126" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">kampus-docs</text>
+<rect x="1.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="13.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="25.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="37.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="49.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="61.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="73.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="85.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="97.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="109.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="121.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="133.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="145.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="157.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="169.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="181.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="193.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="205.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="217.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="229.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="241.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="253.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="265.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="277.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="289.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="301.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="313.0" y="131" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="325.0" y="131" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="337.0" y="131" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="349.0" y="131" width="10.0" height="12" rx="2" fill="#21262d"/>
+
+</g>
+<g class="fade" style="--d:0.27s">
+<text x="0" y="159" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">moodle-local_extendednav</text>
+<rect x="1.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="13.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="25.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="37.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="49.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="61.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="73.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="85.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="97.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="109.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="121.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="133.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="145.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="157.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="169.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="181.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="193.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="205.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="217.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="229.0" y="164" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="241.0" y="164" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="253.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="265.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="277.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="289.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="301.0" y="164" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="313.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="325.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="337.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="349.0" y="164" width="10.0" height="12" rx="2" fill="#21262d"/>
+
+</g>
+<g class="fade" style="--d:0.34s">
+<text x="0" y="192" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">transcription-service</text>
+<rect x="1.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="13.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="25.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="37.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="49.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="61.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="73.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="85.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="97.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="109.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="121.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="133.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="145.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="157.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="169.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="181.0" y="197" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="193.0" y="197" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="205.0" y="197" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="217.0" y="197" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="229.0" y="197" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="241.0" y="197" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="253.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="265.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="277.0" y="197" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="289.0" y="197" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="301.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="313.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="325.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="337.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="349.0" y="197" width="10.0" height="12" rx="2" fill="#21262d"/>
+
+</g>
+<g class="fade" style="--d:0.41s">
+<text x="0" y="225" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">file-manager-service</text>
+<rect x="1.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="13.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="25.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="37.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="49.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="61.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="73.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="85.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="97.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="109.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="121.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="133.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="145.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="157.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="169.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="181.0" y="230" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="193.0" y="230" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="205.0" y="230" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="217.0" y="230" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="229.0" y="230" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="241.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="253.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="265.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="277.0" y="230" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="289.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="301.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="313.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="325.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="337.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="349.0" y="230" width="10.0" height="12" rx="2" fill="#21262d"/>
+
+</g>
+<g class="fade" style="--d:0.48s">
+<text x="0" y="258" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">moodle-local_delegateaccount</text>
+<rect x="1.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="13.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="25.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="37.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="49.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="61.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="73.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="85.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="97.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="109.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="121.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="133.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="145.0" y="263" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="157.0" y="263" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="169.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="181.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="193.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="205.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="217.0" y="263" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="229.0" y="263" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="241.0" y="263" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="253.0" y="263" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="265.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="277.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="289.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="301.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="313.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="325.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="337.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="349.0" y="263" width="10.0" height="12" rx="2" fill="#21262d"/>
+
+</g>
+<g class="fade" style="--d:0.55s">
+<text x="0" y="291" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">moodle-design-system</text>
+<rect x="1.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="13.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="25.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="37.0" y="296" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="49.0" y="296" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="61.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="73.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="85.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="97.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="109.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="121.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="133.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="145.0" y="296" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="157.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="169.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="181.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="193.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="205.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="217.0" y="296" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="229.0" y="296" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="241.0" y="296" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="253.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="265.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="277.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="289.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="301.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="313.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="325.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="337.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="349.0" y="296" width="10.0" height="12" rx="2" fill="#21262d"/>
+
+</g>
+<g class="fade" style="--d:0.62s">
+<text x="0" y="324" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">moodle-local_multidash</text>
+<rect x="1.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="13.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="25.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="37.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="49.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="61.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="73.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="85.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="97.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="109.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="121.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="133.0" y="329" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="145.0" y="329" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="157.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="169.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="181.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="193.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="205.0" y="329" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="217.0" y="329" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="229.0" y="329" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="241.0" y="329" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="253.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="265.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="277.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="289.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="301.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="313.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="325.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="337.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="349.0" y="329" width="10.0" height="12" rx="2" fill="#21262d"/>
+
+</g>
+<g class="fade" style="--d:0.69s">
+<text x="0" y="357" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">captioning-service</text>
+<rect x="1.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="13.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="25.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="37.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="49.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="61.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="73.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="85.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="97.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="109.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="121.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="133.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="145.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="157.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="169.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="181.0" y="362" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="193.0" y="362" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="205.0" y="362" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="217.0" y="362" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="229.0" y="362" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<rect x="241.0" y="362" width="10.0" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="253.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="265.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="277.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="289.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="301.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="313.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="325.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="337.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+<rect x="349.0" y="362" width="10.0" height="12" rx="2" fill="#21262d"/>
+
+</g>
+<text x="1.0" y="388" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="start">27 Nov</text>
+<text x="359.0" y="388" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">26 Dec</text>
+<text x="245" y="408" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">Fewer</text>
+<rect x="251" y="398" width="12" height="12" rx="2" fill="#21262d"/>
+<rect x="266" y="398" width="12" height="12" rx="2" fill="#14b8a6" fill-opacity="0.5"/>
+<rect x="281" y="398" width="12" height="12" rx="2" fill="#14b8a6" fill-opacity="0.67"/>
+<rect x="296" y="398" width="12" height="12" rx="2" fill="#14b8a6" fill-opacity="0.83"/>
+<rect x="311" y="398" width="12" height="12" rx="2" fill="#14b8a6" fill-opacity="1"/>
+<text x="360" y="408" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">More</text>
+</g>
+</svg>

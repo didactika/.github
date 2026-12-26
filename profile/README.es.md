@@ -17,10 +17,7 @@
   <a href="https://github.com/didactika">EN</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/stats-es-dark.svg">
-  <img alt="Organisation statistics" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/stats-es-light.svg" width="100%">
-</picture>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/stats-es-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/stats-narrow-es-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/stats-narrow-es-light.svg"><img alt="Organisation statistics" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/stats-es-light.svg" width="100%"></picture>
 
 ## Quiénes somos
 
@@ -52,24 +49,15 @@ Creemos en una infraestructura educativa libre, robusta y escalable, capaz de re
 </p>
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-es-dark.svg">
-  <img alt="Commits por día en los últimos 30 días, y los días con actividad de los 8 repositorios más recientes" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-es-light.svg" width="100%">
-</picture>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-es-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-narrow-es-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-narrow-es-light.svg"><img alt="Commits por día en los últimos 30 días, y los días con actividad de los 8 repositorios más recientes" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-es-light.svg" width="100%"></picture>
 </p>
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-es-dark.svg">
-  <img alt="Commits semanales, últimas 52 semanas" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-es-light.svg" width="100%">
-</picture>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-es-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-narrow-es-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-narrow-es-light.svg"><img alt="Commits semanales, últimas 52 semanas" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-es-light.svg" width="100%"></picture>
 </p>
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-es-dark.svg">
-  <img alt="Commits por día de la semana" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-es-light.svg" width="100%">
-</picture>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-es-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-narrow-es-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-narrow-es-light.svg"><img alt="Commits por día de la semana" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-es-light.svg" width="100%"></picture>
 </p>
 
 ## Colaboradores

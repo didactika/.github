@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img">
+<rect width="360" height="150" fill="#ffffff"/>
+<style>
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(9px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+.rise{animation:rise .7s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+.fade{animation:fade .8s ease-out var(--d,0s) both}
+.draw{animation:draw 1.7s ease-out .1s both}
+@media (prefers-reduced-motion:reduce){
+.bar,.rise,.fade,.draw{animation:none;transform:none;opacity:1;stroke-dashoffset:0}
+}
+</style>
+<style>
+@keyframes grow-up{from{transform:scaleY(0)}}
+.column{transform-box:fill-box;transform-origin:center bottom;animation:grow-up .9s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+@media (prefers-reduced-motion:reduce){.column{animation:none;transform:none}}
+</style>
+<text x="0" y="16" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0b0b0b" text-anchor="start">Commits by day of week</text>
+<line x1="0" y1="126" x2="360" y2="126" stroke="#c3c2b7" stroke-width="1"/>
+<path class="column" style="--d:0.00s" d="M8.714285714285715,126V95.6Q8.714285714285715,90.6 13.714285714285715,90.6H37.714285714285715Q42.714285714285715,90.6 42.714285714285715,95.6V126Z" fill="#0d9488" fill-opacity="0.5"/>
+<text x="25.714285714285715" y="84.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle">221</text>
+<text x="25.714285714285715" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Mon</text>
+<path class="column" style="--d:0.07s" d="M60.14285714285714,126V78.8Q60.14285714285714,73.8 65.14285714285714,73.8H89.14285714285714Q94.14285714285714,73.8 94.14285714285714,78.8V126Z" fill="#0d9488" fill-opacity="0.5"/>
+<text x="77.14285714285714" y="67.8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle">326</text>
+<text x="77.14285714285714" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Tue</text>
+<path class="column" style="--d:0.14s" d="M111.57142857142858,126V57.0Q111.57142857142858,52.0 116.57142857142858,52.0H140.57142857142858Q145.57142857142858,52.0 145.57142857142858,57.0V126Z" fill="#0d9488"/>
+<text x="128.57142857142858" y="46.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle">462</text>
+<text x="128.57142857142858" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Wed</text>
+<path class="column" style="--d:0.21s" d="M163,126V75.7Q163,70.7 168,70.7H192Q197,70.7 197,75.7V126Z" fill="#0d9488" fill-opacity="0.5"/>
+<text x="180" y="64.7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle">345</text>
+<text x="180" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Thu</text>
+<path class="column" style="--d:0.28s" d="M214.42857142857144,126V86.0Q214.42857142857144,81.0 219.42857142857144,81.0H243.42857142857144Q248.42857142857144,81.0 248.42857142857144,86.0V126Z" fill="#0d9488" fill-opacity="0.5"/>
+<text x="231.42857142857144" y="75.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle">281</text>
+<text x="231.42857142857144" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Fri</text>
+<path class="column" style="--d:0.35s" d="M265.8571428571429,126V107.5Q265.8571428571429,102.5 270.8571428571429,102.5H294.8571428571429Q299.8571428571429,102.5 299.8571428571429,107.5V126Z" fill="#0d9488" fill-opacity="0.5"/>
+<text x="282.8571428571429" y="96.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle">147</text>
+<text x="282.8571428571429" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Sat</text>
+<path class="column" style="--d:0.42s" d="M317.2857142857143,126V107.8Q317.2857142857143,102.8 322.2857142857143,102.8H346.2857142857143Q351.2857142857143,102.8 351.2857142857143,107.8V126Z" fill="#0d9488" fill-opacity="0.5"/>
+<text x="334.2857142857143" y="96.8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#52514e" text-anchor="middle">145</text>
+<text x="334.2857142857143" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Sun</text>
+</svg>

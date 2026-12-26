@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="170" viewBox="0 0 360 170" role="img">
+<rect width="360" height="170" fill="#ffffff"/>
+<style>
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(9px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+.rise{animation:rise .7s cubic-bezier(.22,1,.36,1) var(--d,0s) both}
+.fade{animation:fade .8s ease-out var(--d,0s) both}
+.draw{animation:draw 1.7s ease-out .1s both}
+@media (prefers-reduced-motion:reduce){
+.bar,.rise,.fade,.draw{animation:none;transform:none;opacity:1;stroke-dashoffset:0}
+}
+</style>
+<g>
+<text x="0" y="16" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0b0b0b" text-anchor="start">Weekly commits, last 52 weeks</text>
+<line x1="40" y1="142" x2="352" y2="142" stroke="#e1e0d9" stroke-width="1"/>
+<text x="32" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">0</text>
+<line x1="40" y1="90" x2="352" y2="90" stroke="#e1e0d9" stroke-width="1"/>
+<text x="32" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">239</text>
+<line x1="40" y1="38" x2="352" y2="38" stroke="#e1e0d9" stroke-width="1"/>
+<text x="32" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">478</text>
+<path class="fade" style="--d:.5s" d="M40.0,142.0L43.3,142.0L46.5,142.0L49.8,142.0L53.0,142.0L56.3,142.0L59.5,141.8L62.8,142.0L66.0,142.0L69.3,142.0L72.5,140.5L75.8,142.0L79.0,142.0L82.3,142.0L85.5,140.9L88.8,142.0L92.0,141.8L95.3,142.0L98.5,140.9L101.8,142.0L105.0,139.8L108.3,142.0L111.5,142.0L114.8,140.3L118.0,142.0L121.3,140.9L124.5,142.0L127.8,141.1L131.0,142.0L134.3,142.0L137.5,142.0L140.8,139.8L144.0,142.0L147.3,141.6L150.5,142.0L153.8,142.0L157.0,142.0L160.3,142.0L163.5,142.0L166.8,142.0L170.0,142.0L173.3,141.8L176.5,142.0L179.8,142.0L183.0,142.0L186.3,139.6L189.5,142.0L192.8,140.0L196.0,142.0L199.3,140.5L202.5,142.0L205.8,140.7L209.0,142.0L212.3,141.6L215.5,142.0L218.8,141.8L222.0,142.0L225.3,140.0L228.5,142.0L231.8,139.0L235.0,142.0L238.3,139.0L241.5,142.0L244.8,139.6L248.0,142.0L251.3,131.6L254.5,142.0L257.8,131.3L261.0,142.0L264.3,141.1L267.5,142.0L270.8,140.0L274.0,142.0L277.3,137.9L280.5,142.0L283.8,130.3L287.0,142.0L290.3,131.8L293.5,142.0L296.8,130.0L300.0,142.0L303.3,121.1L306.5,142.0L309.8,95.2L313.0,142.0L316.3,129.4L319.5,142.0L322.8,141.6L326.0,142.0L329.3,138.7L332.5,111.8L335.8,129.4L339.0,106.1L342.3,117.8L345.5,122.0L348.8,47.8L352.0,117.0L352.0,142L40.0,142Z" fill="rgba(13,148,136,0.14)"/>
+<path class="draw" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="M40.0,142.0L43.3,142.0L46.5,142.0L49.8,142.0L53.0,142.0L56.3,142.0L59.5,141.8L62.8,142.0L66.0,142.0L69.3,142.0L72.5,140.5L75.8,142.0L79.0,142.0L82.3,142.0L85.5,140.9L88.8,142.0L92.0,141.8L95.3,142.0L98.5,140.9L101.8,142.0L105.0,139.8L108.3,142.0L111.5,142.0L114.8,140.3L118.0,142.0L121.3,140.9L124.5,142.0L127.8,141.1L131.0,142.0L134.3,142.0L137.5,142.0L140.8,139.8L144.0,142.0L147.3,141.6L150.5,142.0L153.8,142.0L157.0,142.0L160.3,142.0L163.5,142.0L166.8,142.0L170.0,142.0L173.3,141.8L176.5,142.0L179.8,142.0L183.0,142.0L186.3,139.6L189.5,142.0L192.8,140.0L196.0,142.0L199.3,140.5L202.5,142.0L205.8,140.7L209.0,142.0L212.3,141.6L215.5,142.0L218.8,141.8L222.0,142.0L225.3,140.0L228.5,142.0L231.8,139.0L235.0,142.0L238.3,139.0L241.5,142.0L244.8,139.6L248.0,142.0L251.3,131.6L254.5,142.0L257.8,131.3L261.0,142.0L264.3,141.1L267.5,142.0L270.8,140.0L274.0,142.0L277.3,137.9L280.5,142.0L283.8,130.3L287.0,142.0L290.3,131.8L293.5,142.0L296.8,130.0L300.0,142.0L303.3,121.1L306.5,142.0L309.8,95.2L313.0,142.0L316.3,129.4L319.5,142.0L322.8,141.6L326.0,142.0L329.3,138.7L332.5,111.8L335.8,129.4L339.0,106.1L342.3,117.8L345.5,122.0L348.8,47.8L352.0,117.0" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40" y1="142" x2="352" y2="142" stroke="#c3c2b7" stroke-width="1"/>
+<text x="40" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="start">Dec</text>
+<text x="144" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="middle">Apr</text>
+<text x="248" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="middle">Aug</text>
+<text x="352" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#898781" text-anchor="end">Dec</text>
+</g>
+</svg>
