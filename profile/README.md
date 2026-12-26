@@ -52,7 +52,7 @@ We believe in free, robust and scalable educational infrastructure, able to meet
 </td>
 </tr>
 <tr>
-<td width="100%" valign="top" align="center">
+<td colspan="2" valign="top" align="center">
 <p>&nbsp;</p>
 <h3><a href="https://github.com/didactika/.github/blob/main/profile/projects/services.md">Services</a></h3>
 <p>Self-hosted services with an HTTP API, shipped as container images.</p>

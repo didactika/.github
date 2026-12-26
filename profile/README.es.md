@@ -52,7 +52,7 @@ Creemos en una infraestructura educativa libre, robusta y escalable, capaz de re
 </td>
 </tr>
 <tr>
-<td width="100%" valign="top" align="center">
+<td colspan="2" valign="top" align="center">
 <p>&nbsp;</p>
 <h3><a href="https://github.com/didactika/.github/blob/main/profile/projects/services.es.md">Servicios</a></h3>
 <p>Servicios autoalojados con API HTTP, distribuidos como imágenes de contenedor.</p>
