@@ -17,6 +17,11 @@
     }
   },
 
+  "contributors": {
+    "$comment": "Logins that are never shown nor counted as contributors.",
+    "exclude": ["claude"]
+  },
+
   "theme": {
     "light": { "brand": "#0d9488" },
     "dark": { "brand": "#14b8a6" }
@@ -57,7 +62,7 @@
       "languages": { "en": "Code by language", "es": "Código por lenguaje" },
       "licenses": { "en": "Repositories by license", "es": "Repositorios por licencia" },
       "weekday": { "en": "Commits by day of week", "es": "Commits por día de la semana" },
-      "perRepo": { "en": "Commits by repository", "es": "Commits por repositorio" },
+      "recent": { "en": "Last 30 days, day by day", "es": "Últimos 30 días, día a día" },
       "activity": { "en": "Weekly commits, last 52 weeks", "es": "Commits semanales, últimas 52 semanas" }
     },
 
@@ -184,6 +189,16 @@
         "style": "major",
         "label": { "en": "Maintained lines", "es": "Líneas mantenidas" }
       }
+    },
+    {
+      "id": "services",
+      "enabled": true,
+      "projectTypes": ["service"],
+      "label": { "en": "Services", "es": "Servicios" },
+      "blurb": {
+        "en": "Self-hosted services with an HTTP API, shipped as container images.",
+        "es": "Servicios autoalojados con API HTTP, distribuidos como imágenes de contenedor."
+      }
     }
   ],
 
@@ -263,6 +278,70 @@
       "desc": {
         "en": "MongoDB-backed persistence for ResilientMQ through Mongoose, including event state tracking, serializer support and a shared connection lifecycle.",
         "es": "Persistencia en MongoDB para ResilientMQ mediante Mongoose, con seguimiento del estado de eventos, serializadores y un ciclo de vida de conexión compartido."
+      }
+    },
+    {
+      "repo": "moodle-local_extendednav",
+      "group": "moodle",
+      "name": "local_extendednav",
+      "desc": {
+        "en": "Manages every navigation of Moodle, from the primary navigation to the site administration: add, rename, reorder or hide items, choose who sees them and block the pages behind the ones they cannot.",
+        "es": "Gestiona todas las navegaciones de Moodle, desde la principal hasta la administración del sitio: añade, renombra, reordena u oculta elementos, elige quién los ve y bloquea las páginas de los que no puede ver."
+      }
+    },
+    {
+      "repo": "moodle-local_modoverrides",
+      "group": "moodle",
+      "name": "local_modoverrides",
+      "desc": {
+        "en": "User and group date overrides for forums and workshops, with the same tab, form and list that quizzes and assignments already have.",
+        "es": "Excepciones de fechas por usuario y grupo para foros y talleres, con la misma pestaña, formulario y lista que ya tienen los cuestionarios y las tareas."
+      }
+    },
+    {
+      "repo": "resilientmq/prisma-connector",
+      "group": "npm",
+      "name": "@resilientmq/prisma-connector",
+      "npm": "@resilientmq/prisma-connector",
+      "desc": {
+        "en": "Prisma persistence for ResilientMQ: fenced inbox leases, distributed outbox claims and automated schema installation.",
+        "es": "Persistencia Prisma para ResilientMQ: leases de inbox protegidos, claims distribuidos de outbox e instalación automática del esquema."
+      }
+    },
+    {
+      "repo": "file-manager-service",
+      "group": "services",
+      "name": "file-manager-service",
+      "desc": {
+        "en": "One API to create, organise, read, share and delete files at any storage provider, without the bytes going through the server.",
+        "es": "Una sola API para crear, organizar, leer, compartir y borrar archivos en cualquier proveedor de almacenamiento, sin que los bytes pasen por el servidor."
+      }
+    },
+    {
+      "repo": "transcription-service",
+      "group": "services",
+      "name": "transcription-service",
+      "desc": {
+        "en": "Speech to text for any audio or video at an address, in several languages, with timed segments as JSON, WebVTT, SubRip or plain text.",
+        "es": "Voz a texto para cualquier audio o vídeo en una dirección, en varios idiomas, con segmentos con tiempos en JSON, WebVTT, SubRip o texto plano."
+      }
+    },
+    {
+      "repo": "translation-service",
+      "group": "services",
+      "name": "translation-service",
+      "desc": {
+        "en": "Machine translation of texts, timed segments and whole documents, keeping the times of the segments and the format of the documents.",
+        "es": "Traducción automática de textos, segmentos con tiempos y documentos completos, conservando los tiempos de los segmentos y el formato de los documentos."
+      }
+    },
+    {
+      "repo": "captioning-service",
+      "group": "services",
+      "name": "captioning-service",
+      "desc": {
+        "en": "Caption tracks for every audio and video of a file manager, in the languages you choose, without ever replacing a caption written by a person.",
+        "es": "Pistas de subtítulos para cada audio y vídeo de un gestor de archivos, en los idiomas que elijas, sin reemplazar nunca un subtítulo escrito por una persona."
       }
     }
   ],
