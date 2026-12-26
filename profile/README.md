@@ -2,7 +2,7 @@
   GENERATED FILE — DO NOT EDIT.
   Rendered from profile/data/content.json + the GitHub API by
   profile-generator, on a schedule. Edit the JSON, not this.
-  Last generated: 2026-12-25
+  Last generated: 2026-12-26
 -->
 
 <a href="https://github.com/didactika"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-on-dark.svg"><img alt="EN" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-on-light.svg" height="32"></picture></a><a href="https://github.com/didactika/.github/blob/main/profile/README.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-off-dark.svg"><img alt="ES" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-off-light.svg" height="32"></picture></a>
@@ -38,14 +38,26 @@ We believe in free, robust and scalable educational infrastructure, able to meet
 <p>&nbsp;</p>
 <h3><a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.md">Moodle plugins</a></h3>
 <p>Plugins that add features to Moodle for teachers, administrators and integrations.</p>
-<p><a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.md"><b>6</b> published</a> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle-unpublished.md"><b>10</b> unpublished</a></p>
+<p><a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.md"><b>7</b> published</a> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle-unpublished.md#released-on-github"><b>6</b> released</a> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle-unpublished.md#in-development"><b>4</b> in development</a></p>
+<p><sub><b>Published:</b> Install it from the Moodle plugins directory.<br><b>Released:</b> Download the GitHub release and install it on your site.<br><b>In development:</b> No release yet: install it from the repository.</sub></p>
 <p>&nbsp;</p>
 </td>
 <td width="50%" valign="top" align="center">
 <p>&nbsp;</p>
 <h3><a href="https://github.com/didactika/.github/blob/main/profile/projects/npm.md">NPM packages</a></h3>
 <p>TypeScript libraries for Node.js backends and data layers.</p>
-<p><a href="https://github.com/didactika/.github/blob/main/profile/projects/npm.md"><b>5</b> published</a> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/npm-unpublished.md"><b>1</b> unpublished</a></p>
+<p><a href="https://github.com/didactika/.github/blob/main/profile/projects/npm.md"><b>6</b> published</a> · <a href="https://github.com/didactika/.github/blob/main/profile/projects/npm-unpublished.md#in-development"><b>1</b> in development</a></p>
+<p><sub><b>Published:</b> Install it from npm.<br><b>In development:</b> No release yet: use it from the repository.</sub></p>
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top" align="center">
+<p>&nbsp;</p>
+<h3><a href="https://github.com/didactika/.github/blob/main/profile/projects/services.md">Services</a></h3>
+<p>Self-hosted services with an HTTP API, shipped as container images.</p>
+<p><a href="https://github.com/didactika/.github/blob/main/profile/projects/services.md"><b>4</b> published</a></p>
+<p><sub><b>Published:</b> Pull its container image from ghcr.io.</sub></p>
 <p>&nbsp;</p>
 </td>
 </tr>
@@ -64,25 +76,24 @@ We believe in free, robust and scalable educational infrastructure, able to meet
 </picture>
 </p>
 
-<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-en-dark.svg">
-  <img alt="Commits by day of week" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-en-light.svg" width="48%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-en-dark.svg">
+  <img alt="Commits per day over the last 30 days, and the days with activity in the 8 most recently active repositories" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/recent-en-light.svg" width="100%">
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/perrepo-en-dark.svg">
-  <img alt="Commits by repository" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/perrepo-en-light.svg" width="48%">
-</picture>
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-en-dark.svg">
   <img alt="Weekly commits, last 52 weeks" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/activity-en-light.svg" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-en-dark.svg">
+  <img alt="Commits by day of week" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/weekday-en-light.svg" width="100%">
+</picture>
+
 ## Contributors
 
-<p><a href="https://github.com/hector-ae21" title="hector-ae21 · 1844 commits"><img src="https://avatars.githubusercontent.com/u/87265357?v=4&s=96" width="64" height="64" alt="hector-ae21"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/E2RD0" title="E2RD0 · 658 commits"><img src="https://avatars.githubusercontent.com/u/20119863?v=4&s=96" width="64" height="64" alt="E2RD0"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/miguelrivasmorantes" title="miguelrivasmorantes · 57 commits"><img src="https://avatars.githubusercontent.com/u/166329855?v=4&s=96" width="64" height="64" alt="miguelrivasmorantes"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Eduardo-Cubiasss" title="Eduardo-Cubiasss · 42 commits"><img src="https://avatars.githubusercontent.com/u/106986590?v=4&s=96" width="64" height="64" alt="Eduardo-Cubiasss"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/alex-borja" title="alex-borja · 24 commits"><img src="https://avatars.githubusercontent.com/u/144816513?v=4&s=96" width="64" height="64" alt="alex-borja"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Cubiasss-Eduardo" title="Cubiasss-Eduardo · 19 commits"><img src="https://avatars.githubusercontent.com/u/149213521?v=4&s=96" width="64" height="64" alt="Cubiasss-Eduardo"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Clizco" title="Clizco · 15 commits"><img src="https://avatars.githubusercontent.com/u/86128395?v=4&s=96" width="64" height="64" alt="Clizco"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/maikol-toyo" title="maikol-toyo · 3 commits"><img src="https://avatars.githubusercontent.com/u/153236141?v=4&s=96" width="64" height="64" alt="maikol-toyo"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/claude" title="claude · 1 commits"><img src="https://avatars.githubusercontent.com/u/81847?v=4&s=96" width="64" height="64" alt="claude"></a></p>
+<p><a href="https://github.com/hector-ae21" title="hector-ae21 · 1682 commits"><img src="https://avatars.githubusercontent.com/u/87265357?v=4&s=96" width="64" height="64" alt="hector-ae21"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/E2RD0" title="E2RD0 · 652 commits"><img src="https://avatars.githubusercontent.com/u/20119863?v=4&s=96" width="64" height="64" alt="E2RD0"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/miguelrivasmorantes" title="miguelrivasmorantes · 57 commits"><img src="https://avatars.githubusercontent.com/u/166329855?v=4&s=96" width="64" height="64" alt="miguelrivasmorantes"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Eduardo-Cubiasss" title="Eduardo-Cubiasss · 42 commits"><img src="https://avatars.githubusercontent.com/u/106986590?v=4&s=96" width="64" height="64" alt="Eduardo-Cubiasss"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/alex-borja" title="alex-borja · 21 commits"><img src="https://avatars.githubusercontent.com/u/144816513?v=4&s=96" width="64" height="64" alt="alex-borja"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Cubiasss-Eduardo" title="Cubiasss-Eduardo · 19 commits"><img src="https://avatars.githubusercontent.com/u/149213521?v=4&s=96" width="64" height="64" alt="Cubiasss-Eduardo"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Clizco" title="Clizco · 15 commits"><img src="https://avatars.githubusercontent.com/u/86128395?v=4&s=96" width="64" height="64" alt="Clizco"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/maikol-toyo" title="maikol-toyo · 3 commits"><img src="https://avatars.githubusercontent.com/u/153236141?v=4&s=96" width="64" height="64" alt="maikol-toyo"></a></p>
 
 ## Contributing
 
@@ -142,5 +153,5 @@ A technical team with a background in Moodle, web development, microservices and
 <p align="center">
   <em>Driving education through open source</em><br>
   <a href="https://didactika.org">didactika.org</a><br>
-  <sub>Updated 2026-12-25 · generated by <a href="https://github.com/didactika/profile-generator/blob/main/generate-profile.mjs">profile-generator</a></sub>
+  <sub>Updated 2026-12-26 · generated by <a href="https://github.com/didactika/profile-generator/blob/main/generate-profile.mjs">profile-generator</a></sub>
 </p>
