@@ -1,7 +1,7 @@
 <!--
   GENERATED FILE — DO NOT EDIT.
   Rendered from profile/data/content.json + the GitHub API by
-  profile-generator. Last generated: 2026-12-27
+  profile-generator. Last generated: 2026-12-28
 -->
 
 <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-on-dark.svg"><img alt="EN" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-on-light.svg" height="32"></picture></a><a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-off-dark.svg"><img alt="ES" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-off-light.svg" height="32"></picture></a>
@@ -21,7 +21,7 @@ Plugins that add features to Moodle for teachers, administrators and integration
 | Plugin | What it does | Moodle | PHP | Latest |
 |:--|:--|:-:|:-:|:-:|
 | <a href="#local_autograder"><b>local_autograder</b></a> | Automatically grades completed activities a teacher hasn&#39;t graded after the deadline | 4.0 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-local_autograder/releases/tag/v1.3.1-m503">v1.3.1-m503</a> |
-| <a href="#local_delegateaccount"><b>local_delegateaccount</b></a> | Moodle local plugin for granting authorised users access to specific accounts through Moodle&#39;s built-in Log… | 4.5 – 5.3 | 8.1+ | <a href="https://github.com/didactika/moodle-local_delegateaccount/releases/tag/v1.3.7-m503">v1.3.7-m503</a> |
+| <a href="#local_delegateaccount"><b>local_delegateaccount</b></a> | Moodle local plugin for granting authorised users access to specific accounts through Moodle&#39;s built-in Log… | 4.5 – 5.3 | 8.1+ | <a href="https://github.com/didactika/moodle-local_delegateaccount/releases/tag/v1.3.8-m503">v1.3.8-m503</a> |
 | <a href="#local_extendednav"><b>local_extendednav</b></a> | Manages every navigation of Moodle, from the primary navigation to the site administration: add, rename,… | 4.5 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-local_extendednav/releases/tag/v2.2.1-m503">v2.2.1-m503</a> |
 | <a href="#local_modoverrides"><b>local_modoverrides</b></a> | User and group date overrides for forums and workshops, with the same tab, form and list that quizzes and… | 4.5 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-local_modoverrides/releases/tag/v1.0.0-m503">v1.0.0-m503</a> |
 | <a href="#local_servicemanager"><b>local_servicemanager</b></a> | Provisions and manages Moodle web services from version-controlled YAML schemas | 4.0 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-local_servicemanager/releases/tag/v1.2.1-m503">v1.2.1-m503</a> |

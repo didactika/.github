@@ -1,7 +1,7 @@
 <!--
   GENERATED FILE — DO NOT EDIT.
   Rendered from profile/data/content.json + the GitHub API by
-  profile-generator. Last generated: 2026-12-27
+  profile-generator. Last generated: 2026-12-28
 -->
 
 <a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle-unpublished.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-off-dark.svg"><img alt="EN" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-off-light.svg" height="32"></picture></a><a href="https://github.com/didactika/.github/blob/main/profile/projects/moodle-unpublished.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-on-dark.svg"><img alt="ES" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-on-light.svg" height="32"></picture></a>
@@ -27,7 +27,7 @@ Aún no están en el directorio de plugins de Moodle. Se pueden instalar desde s
 | <a href="#smarturlplayer_bunny"><b>smarturlplayer_bunny</b></a> | Smart URL player extension for Moodle that plays Bunny Stream videos in their player, with site-wide player… | 4.5 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-smarturlplayer_bunny/releases/tag/v1.0.0-m503">v1.0.0-m503</a> |
 | <a href="#smarturlplayer_youtube"><b>smarturlplayer_youtube</b></a> | Smart URL player extension for Moodle that plays YouTube links in the privacy-enhanced YouTube player, with… | 4.5 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-smarturlplayer_youtube/releases/tag/v1.0.0-m503">v1.0.0-m503</a> |
 | <a href="#smarturlsource_courseurls"><b>smarturlsource_courseurls</b></a> | Smart URL catalogue extension for Moodle that lets teachers create a Smart URL from a URL activity the course… | 4.5 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-smarturlsource_courseurls/releases/tag/v1.0.0-m503">v1.0.0-m503</a> |
-| <a href="#tool_openapi"><b>tool_openapi</b></a> | Expone el catálogo activo de funciones de servicios web de Moodle como un documento OpenAPI 3.1, con control… | 4.5 – 5.2 | — | <a href="https://github.com/didactika/moodle-tool_openapi/releases/tag/v1.0.0">v1.0.0</a> |
+| <a href="#tool_openapi"><b>tool_openapi</b></a> | Expone el catálogo activo de funciones de servicios web de Moodle como un documento OpenAPI 3.1, con control… | 4.5 – 5.3 | 8.3+ | <a href="https://github.com/didactika/moodle-tool_openapi/releases/tag/v1.0.0">v1.0.0</a> |
 
 ### ¿Qué funciona en mi Moodle?
 
@@ -40,7 +40,7 @@ Aún no están en el directorio de plugins de Moodle. Se pueden instalar desde s
 | <a href="#smarturlplayer_bunny">smarturlplayer_bunny</a> | ✅ | ✅ | ✅ | ✅ | ✅ |
 | <a href="#smarturlplayer_youtube">smarturlplayer_youtube</a> | ✅ | ✅ | ✅ | ✅ | ✅ |
 | <a href="#smarturlsource_courseurls">smarturlsource_courseurls</a> | ✅ | ✅ | ✅ | ✅ | ✅ |
-| <a href="#tool_openapi">tool_openapi</a> | ✅ | ✅ | ✅ | ✅ | · |
+| <a href="#tool_openapi">tool_openapi</a> | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ---
 
@@ -108,11 +108,11 @@ Smart URL catalogue extension for Moodle that lets teachers create a Smart URL f
 
 #### tool_openapi
 
-<p><a href="https://moodle.org"><img alt="Moodle 4.5+" src="https://img.shields.io/badge/Moodle-4.5+-f98012?style=flat-square&logo=moodle&logoColor=white"></a> <a href="https://github.com/didactika/moodle-tool_openapi/blob/main/LICENSE"><img alt="License GPL v3" src="https://img.shields.io/badge/License-GPL_v3-blue?style=flat-square"></a> <img alt="release" src="https://img.shields.io/github/v/release/didactika/moodle-tool_openapi?style=flat-square&color=0d9488&labelColor=1f2328&label=release"></p>
+<p><a href="https://moodle.org"><img alt="Moodle 4.5+" src="https://img.shields.io/badge/Moodle-4.5+-f98012?style=flat-square&logo=moodle&logoColor=white"></a> <a href="https://www.php.net"><img alt="PHP 8.3+" src="https://img.shields.io/badge/PHP-8.3+-777bb4?style=flat-square&logo=php&logoColor=white"></a> <a href="https://github.com/didactika/moodle-tool_openapi/blob/main/LICENSE"><img alt="License GPL v3" src="https://img.shields.io/badge/License-GPL_v3-blue?style=flat-square"></a> <img alt="release" src="https://img.shields.io/github/v/release/didactika/moodle-tool_openapi?style=flat-square&color=0d9488&labelColor=1f2328&label=release"></p>
 
 Expone el catálogo activo de funciones de servicios web de Moodle como un documento OpenAPI 3.1, con control de acceso configurable y esquemas derivados de las definiciones de la API externa de la plataforma.
 
-<p><b>Moodle compatible:</b> <code>4.5</code> · <code>5.0</code> · <code>5.1</code> · <code>5.2</code></p>
+<p><b>Moodle compatible:</b> <code>4.5</code> · <code>5.0</code> · <code>5.1</code> · <code>5.2</code> · <code>5.3</code></p>
 
 <sub><a href="https://github.com/didactika/moodle-tool_openapi">GitHub</a> · <a href="https://github.com/didactika/moodle-tool_openapi/releases">Versiones</a></sub>
 
