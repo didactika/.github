@@ -20,11 +20,11 @@
 </style>
 <text x="0" y="16" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="start">Commits by day of week</text>
 <line x1="0" y1="126" x2="360" y2="126" stroke="#383835" stroke-width="1"/>
-<path class="column" style="--d:0.00s" d="M8.714285714285715,126V84.1Q8.714285714285715,79.1 13.714285714285715,79.1H37.714285714285715Q42.714285714285715,79.1 42.714285714285715,84.1V126Z" fill="#14b8a6" fill-opacity="0.5"/>
-<text x="25.714285714285715" y="73.1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">294</text>
+<path class="column" style="--d:0.00s" d="M8.714285714285715,126V81.1Q8.714285714285715,76.1 13.714285714285715,76.1H37.714285714285715Q42.714285714285715,76.1 42.714285714285715,81.1V126Z" fill="#14b8a6" fill-opacity="0.5"/>
+<text x="25.714285714285715" y="70.1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">313</text>
 <text x="25.714285714285715" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Mon</text>
-<path class="column" style="--d:0.07s" d="M60.14285714285714,126V77.7Q60.14285714285714,72.7 65.14285714285714,72.7H89.14285714285714Q94.14285714285714,72.7 94.14285714285714,77.7V126Z" fill="#14b8a6" fill-opacity="0.5"/>
-<text x="77.14285714285714" y="66.7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">334</text>
+<path class="column" style="--d:0.07s" d="M60.14285714285714,126V73.4Q60.14285714285714,68.4 65.14285714285714,68.4H89.14285714285714Q94.14285714285714,68.4 94.14285714285714,73.4V126Z" fill="#14b8a6" fill-opacity="0.5"/>
+<text x="77.14285714285714" y="62.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">361</text>
 <text x="77.14285714285714" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#898781" text-anchor="middle">Tue</text>
 <path class="column" style="--d:0.14s" d="M111.57142857142858,126V57.0Q111.57142857142858,52.0 116.57142857142858,52.0H140.57142857142858Q145.57142857142858,52.0 145.57142857142858,57.0V126Z" fill="#14b8a6"/>
 <text x="128.57142857142858" y="46.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c3c2b7" text-anchor="middle">464</text>
