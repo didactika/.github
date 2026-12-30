@@ -51,7 +51,7 @@
 <path class="column" style="--d:0.39s" d="M313.0,106V97.2Q313.0,94.2 316.0,94.2H320.0Q323.0,94.2 323.0,97.2V106Z" fill="#0d9488"/>
 <path class="column" style="--d:0.40s" d="M325.0,106V84.0Q325.0,81.0 328.0,81.0H332.0Q335.0,81.0 335.0,84.0V106Z" fill="#0d9488"/>
 <path class="column" style="--d:0.42s" d="M337.0,106V85.3Q337.0,82.3 340.0,82.3H344.0Q347.0,82.3 347.0,85.3V106Z" fill="#0d9488"/>
-<path class="column" style="--d:0.43s" d="M349.0,106V101.8Q349.0,98.8 352.0,98.8H356.0Q359.0,98.8 359.0,101.8V106Z" fill="#0d9488"/>
+<path class="column" style="--d:0.43s" d="M349.0,106V100.7Q349.0,97.7 352.0,97.7H356.0Q359.0,97.7 359.0,100.7V106Z" fill="#0d9488"/>
 <line x1="0" y1="106" x2="360" y2="106" stroke="#c3c2b7" stroke-width="1"/>
 <g class="fade" style="--d:.5s"><text x="186.0" y="54.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#52514e" text-anchor="middle">173</text></g>
 <g class="fade" style="--d:0.20s">
