@@ -1,7 +1,7 @@
 <!--
   GENERATED FILE — DO NOT EDIT.
   Rendered from profile/data/content.json + the GitHub API by
-  profile-generator. Last generated: 2026-12-29
+  profile-generator. Last generated: 2026-12-30
 -->
 
 <a href="https://github.com/didactika/.github/blob/main/profile/projects/npm.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-on-dark.svg"><img alt="EN" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-en-on-light.svg" height="32"></picture></a><a href="https://github.com/didactika/.github/blob/main/profile/projects/npm.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-off-dark.svg"><img alt="ES" src="https://raw.githubusercontent.com/didactika/.github/main/profile/assets/tab-es-off-light.svg" height="32"></picture></a>
@@ -23,7 +23,7 @@ TypeScript libraries for Node.js backends and data layers.
 | <a href="#didactikamoodle-client"><b>@didactika/moodle-client</b></a> | TypeScript client that builds and sends authenticated requests to Moodle&#39;s web services API, handling tokens… | <a href="https://github.com/didactika/moodle-client/releases/tag/v2.1.0">v2.1.0</a> | <code>2.x</code> <code>1.x</code> | <code>npm install @didactika/moodle-client</code> |
 | <a href="#didactikaprisma-autoread"><b>@didactika/prisma-autoread</b></a> | Drop-in search endpoints for Express + Prisma | <a href="https://github.com/didactika/prisma-autoread/releases/tag/v1.3.4">v1.3.4</a> |  | <code>npm install @didactika/prisma-autoread</code> |
 | <a href="#prisma-entity"><b>prisma-entity</b></a> | Adds the Active Record pattern, a declarative query builder, cross-engine case-insensitive search,… | <a href="https://github.com/didactika/prisma-entity/releases/tag/v3.3.0">v3.3.0</a> | <code>3.x</code> <code>2.x</code> | <code>npm install @didactika/prisma-entity</code> |
-| <a href="#resilientmqcore"><b>@resilientmq/core</b></a> | A lightweight asynchronous messaging engine for Node.js and TypeScript, with automatic retries, local… | <a href="https://github.com/resilientmq/core/releases/tag/v3.1.0">v3.1.0</a> |  | <code>npm install @resilientmq/core</code> |
+| <a href="#resilientmqcore"><b>@resilientmq/core</b></a> | A lightweight asynchronous messaging engine for Node.js and TypeScript, with automatic retries, local… | <a href="https://github.com/resilientmq/core/releases/tag/v3.1.1">v3.1.1</a> |  | <code>npm install @resilientmq/core</code> |
 | <a href="#resilientmqmongoose-connector"><b>@resilientmq/mongoose-connector</b></a> | MongoDB-backed persistence for ResilientMQ through Mongoose, including event state tracking, serializer… | <a href="https://github.com/resilientmq/mongoose-connector/releases/tag/v3.1.2">v3.1.2</a> |  | <code>npm install @resilientmq/mongoose-connector</code> |
 | <a href="#resilientmqprisma-connector"><b>@resilientmq/prisma-connector</b></a> | Prisma persistence for ResilientMQ: fenced inbox leases, distributed outbox claims and automated schema… | <a href="https://github.com/resilientmq/prisma-connector/releases/tag/v0.1.5">v0.1.5</a> |  | <code>npm install @resilientmq/prisma-connector</code> |
 
